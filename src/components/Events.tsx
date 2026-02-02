@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import weddingImage from "@/assets/wedding-ceremony.jpg";
+import boda from "@/assets/boda.jpeg";
 import quinceaneraImage from "@/assets/quinceanera.jpg";
 import corporateImage from "@/assets/corporate-event.jpg";
 import socialImage from "@/assets/social-event.jpg";
@@ -9,11 +9,11 @@ const Events = () => {
   const events = [
     {
       title: "Bodas",
-      description: "El día más especial de tu vida merece un escenario mágico. Nuestros jardines ofrecen el ambiente romántico perfecto para tu ceremonia y recepción.",
-      image: weddingImage,
-      features: ["Ceremonia en jardín", "Salón de recepción", "Decoración incluida", "Coordinación profesional"],
+      description: "El día más especial de tu vida merece un lugar increible y con un ambiente perfecto",
+      image: boda,
+      features: ["Habitaciones para los invitados"],
     },
-    {
+    /*{
       title: "XV Años",
       description: "Celebra esta importante tradición en un espacio elegante y memorable. Creamos la fiesta de tus sueños con todos los detalles especiales.",
       image: quinceaneraImage,
@@ -30,7 +30,7 @@ const Events = () => {
       description: "Aniversarios, graduaciones, bautizos y cualquier celebración especial. Hacemos que cada momento sea único e inolvidable.",
       image: socialImage,
       features: ["Versatilidad de espacios", "Menús personalizados", "Ambientación flexible", "Servicio completo"],
-    },
+    },*/
   ];
 
   const scrollToContact = () => {

@@ -2,15 +2,16 @@ import weddingImage from "@/assets/wedding-ceremony.jpg";
 import quinceaneraImage from "@/assets/quinceanera.jpg";
 import corporateImage from "@/assets/corporate-event.jpg";
 import socialImage from "@/assets/social-event.jpg";
-import heroImage from "@/assets/hero-garden.jpg";
+import salon from "@/assets/fondo-salon.png";
+import alberca from "@/assets/alberca.jpeg";
 
 const Gallery = () => {
   const images = [
-    { src: heroImage, alt: "Vista panorámica del jardín", span: "col-span-2 row-span-2" },
-    { src: weddingImage, alt: "Ceremonia de boda", span: "col-span-1 row-span-1" },
-    { src: quinceaneraImage, alt: "Fiesta de XV años", span: "col-span-1 row-span-1" },
+    { src: salon, alt: "Vista panorámica del jardín", span: "col-span-2 row-span-2" },
+    { src: alberca, alt: "Alberca", span: "col-span-1 row-span-1" },
+    /*{ src: quinceaneraImage, alt: "Fiesta de XV años", span: "col-span-1 row-span-1" },
     { src: corporateImage, alt: "Evento corporativo", span: "col-span-1 row-span-1" },
-    { src: socialImage, alt: "Evento social", span: "col-span-1 row-span-1" },
+    { src: socialImage, alt: "Evento social", span: "col-span-1 row-span-1" },*/
   ];
 
   return (
