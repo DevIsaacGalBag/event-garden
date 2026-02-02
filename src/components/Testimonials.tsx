@@ -6,10 +6,10 @@ const Testimonials = () => {
     {
       name: "María y Carlos Rodríguez",
       event: "Boda",
-      text: "Nuestro día especial fue perfecto gracias a Jardín Esmeralda. El lugar es hermoso y el equipo hizo que todo fluyera sin problemas. ¡Altamente recomendado!",
+      text: "Nuestro día especial fue perfecto gracias a Jardín El León. El lugar es hermoso y el equipo hizo que todo fluyera sin problemas. ¡Altamente recomendado!",
       rating: 5,
     },
-    {
+    /*{
       name: "Sofía Martínez",
       event: "XV Años",
       text: "Celebrar mis quince años en este jardín fue un sueño hecho realidad. La decoración quedó hermosa y todos mis invitados quedaron encantados con el lugar.",
@@ -26,7 +26,7 @@ const Testimonials = () => {
       event: "Aniversario",
       text: "Celebramos nuestro 25 aniversario aquí y fue mágico. El jardín de noche con las luces es espectacular. Gracias por hacer de nuestra celebración algo memorable.",
       rating: 5,
-    },
+    },*/
   ];
 
   return (
