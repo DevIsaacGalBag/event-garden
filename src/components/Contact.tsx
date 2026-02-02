@@ -34,17 +34,17 @@ const Contact = () => {
     {
       icon: Phone,
       title: "Teléfono",
-      content: "+52 (55) 1234-5678",
+      content: "+52 777 232 6226, +52 777 550 2153 ",
     },
     {
       icon: Mail,
       title: "Email",
-      content: "eventos@jardinesmeralda.com",
+      content: "eventos-elLeon@gmail.com, adrianabag1977@gmail.com",
     },
     {
       icon: Clock,
       title: "Horario",
-      content: "Lun - Dom: 9:00 AM - 8:00 PM",
+      content: "Lun - Dom: 8:00 AM - 10:00 PM",
     },
   ];
 

@@ -5,17 +5,17 @@ const About = () => {
     {
       icon: Leaf,
       title: "Naturaleza Exuberante",
-      description: "Amplios jardines con vegetación tropical y espacios verdes perfectamente cuidados",
+      description: "Espacios verdes perfectamente cuidados",
     },
     {
       icon: Users,
       title: "Capacidad Flexible",
-      description: "Espacios adaptables desde 50 hasta 500 personas para tu evento ideal",
+      description: "Espacios adaptables desde 20 hasta 200 personas para tu evento ideal",
     },
     {
       icon: Award,
-      title: "Experiencia Premium",
-      description: "Más de 15 años creando eventos memorables con servicios de primera clase",
+      title: "Experiencia Inolvidable",
+      description: "Más de 2 años creando eventos memorables con servicios de calidad",
     },
     {
       icon: Heart,
@@ -33,7 +33,7 @@ const About = () => {
           </h2>
           <div className="w-24 h-1 bg-gradient-gold mx-auto mb-8" />
           <p className="font-inter text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Jardín Esmeralda es más que un espacio para eventos, es el lugar donde los sueños se hacen realidad.
+            Jardín León es más que un espacio para eventos, es el lugar donde los sueños se hacen realidad.
             Nuestro jardin combinado con instalaciones de calidad crean el ambiente perfecto
             para celebrar los momentos más importantes de tu vida.
           </p>
@@ -58,26 +58,6 @@ const About = () => {
           ))}
         </div>
 
-        <div className="mt-20 bg-primary/5 rounded-3xl p-8 md:p-12 lg:p-16">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            <div>
-              <div className="font-playfair text-4xl md:text-5xl font-bold text-primary mb-2">15+</div>
-              <div className="font-inter text-muted-foreground">Años de experiencia</div>
-            </div>
-            <div>
-              <div className="font-playfair text-4xl md:text-5xl font-bold text-primary mb-2">1000+</div>
-              <div className="font-inter text-muted-foreground">Eventos realizados</div>
-            </div>
-            <div>
-              <div className="font-playfair text-4xl md:text-5xl font-bold text-primary mb-2">500</div>
-              <div className="font-inter text-muted-foreground">Capacidad máxima</div>
-            </div>
-            <div>
-              <div className="font-playfair text-4xl md:text-5xl font-bold text-primary mb-2">98%</div>
-              <div className="font-inter text-muted-foreground">Clientes satisfechos</div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );

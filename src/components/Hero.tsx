@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
-import heroImage from "@/assets/hero-garden.jpg";
+import fondo from "@/assets/fondo-salon.png"
 
 const Hero = () => {
   const scrollToContact = () => {
@@ -15,7 +15,7 @@ const Hero = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
         <img
-          src={heroImage}
+          src={fondo}
           alt="Jardín Esmeralda - Jardín de eventos"
           className="w-full h-full object-cover"
         />
@@ -25,7 +25,7 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-10 container mx-auto px-4 lg:px-8 text-center text-white">
         <h1 className="font-playfair text-5xl md:text-7xl lg:text-8xl font-bold mb-6 animate-fade-in">
-          Jardín Esmeralda
+            Jardín El León
         </h1>
         <p className="font-inter text-xl md:text-2xl lg:text-3xl mb-4 max-w-3xl mx-auto animate-fade-in opacity-95">
           El escenario perfecto para tus momentos más especiales
